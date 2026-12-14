@@ -105,7 +105,7 @@
 						<label for="npt_newtab"> open in new tab</label>
 					</div>
 					<div>
-						<a class="btn primary" href="../"><i class="icon-folder"></i></a>
+						<a class="btn primary" href="../"><i class="icon-arrow-up"></i></a>
 						<a class="btn primary" href="#" data-role="refreshbtn"><i class="icon-refresh"></i></a>
 					</div>
 				</div>
