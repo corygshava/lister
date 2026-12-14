@@ -17,4 +17,5 @@ add the runtime generation
 [ongoing]
 
 [undone]
-
+make a drag and drop page with all the styles, SSR and logic in one place
+    basically a file that can be pasted anywhere and still work like a dream whenever
